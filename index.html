@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArcticEdge Heating &amp; Cooling — Demo Tiers</title>
+  <meta name="description" content="Choose a demo tier for ArcticEdge Heating &amp; Cooling: Starter, Standard, or Premium HVAC website packages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0A1628;
+      --ice: #4FC3F7;
+      --steel: #78909C;
+      --white: #F0F8FF;
+      --orange: #FF6B35;
+      --navy-2: #122036;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: radial-gradient(circle at 50% 0%, #122036 0%, var(--navy) 55%, #050b14 100%);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px 64px;
+    }
+    h1, h2, h3, .brand { font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; }
+
+    .logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+    .logo-mark {
+      width: 52px; height: 52px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--ice), #1b6fa8);
+      display: grid; place-items: center;
+      box-shadow: 0 8px 24px rgba(79,195,247,0.35);
+    }
+    .brand { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 700; }
+    .brand span { color: var(--ice); }
+    .tagline {
+      color: var(--steel); font-size: 1.05rem; text-align: center;
+      max-width: 620px; margin: 6px auto 8px; line-height: 1.5;
+    }
+    .kicker {
+      text-transform: uppercase; letter-spacing: 3px; color: var(--orange);
+      font-family: 'Oswald', sans-serif; font-size: 0.8rem; margin-top: 30px;
+    }
+
+    .cards {
+      display: grid; gap: 26px; margin-top: 38px; width: 100%;
+      max-width: 1080px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      position: relative;
+      background: linear-gradient(160deg, var(--navy-2), #0c1a2e);
+      border: 1px solid rgba(120,144,156,0.25);
+      border-radius: 18px;
+      padding: 34px 28px 30px;
+      text-decoration: none; color: var(--white);
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .card::before {
+      content: ""; position: absolute; inset: 0;
+      background: radial-gradient(circle at 50% -20%, rgba(79,195,247,0.18), transparent 60%);
+      opacity: 0; transition: opacity .35s ease;
+    }
+    .card:hover { transform: translateY(-8px); border-color: var(--ice); box-shadow: 0 24px 50px rgba(0,0,0,0.55); }
+    .card:hover::before { opacity: 1; }
+    .card.featured { border-color: var(--orange); }
+    .card.featured .ribbon { display: block; }
+    .ribbon {
+      display: none; position: absolute; top: 16px; right: -36px;
+      background: var(--orange); color: #fff; font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 6px 44px; transform: rotate(45deg);
+    }
+    .tier-name { font-size: 1.7rem; font-weight: 600; }
+    .tier-name .ice { color: var(--ice); }
+    .price { font-family: 'Oswald', sans-serif; font-size: 2.6rem; font-weight: 700; margin: 10px 0 2px; }
+    .price small { font-size: 0.9rem; color: var(--steel); font-weight: 400; }
+    .tier-desc { color: var(--steel); line-height: 1.55; margin: 8px 0 18px; flex-grow: 1; }
+    .feat { list-style: none; margin-bottom: 22px; }
+    .feat li { padding: 5px 0 5px 26px; position: relative; font-size: 0.95rem; color: #cfe6f5; }
+    .feat li::before {
+      content: "❄"; position: absolute; left: 0; color: var(--ice); font-size: 0.85rem; top: 6px;
+    }
+    .go {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 1px;
+      background: var(--ice); color: var(--navy); font-weight: 600;
+      padding: 12px 18px; border-radius: 10px; transition: background .25s ease, gap .25s ease;
+    }
+    .card.featured .go { background: var(--orange); color: #fff; }
+    .card:hover .go { gap: 14px; }
+
+    footer { margin-top: 52px; color: var(--steel); font-size: 0.85rem; text-align: center; }
+    footer a { color: var(--ice); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="logo-row">
+    <div class="logo-mark" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A1628" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/>
+      </svg>
+    </div>
+    <div class="brand">Arctic<span>Edge</span></div>
+  </div>
+  <p class="tagline">Heating &amp; Cooling website demos — built cool, fast, and conversion-ready. Pick a tier to preview the live experience.</p>
+  <div class="kicker">Choose Your Demo</div>
+
+  <div class="cards">
+    <a class="card" href="./starter/index.html">
+      <div class="tier-name">Starter</div>
+      <div class="price">$749<small> / one-time</small></div>
+      <p class="tier-desc">A sharp single-page presence with animated branding and the essentials customers need to call you.</p>
+      <ul class="feat">
+        <li>Animated AC hero</li>
+        <li>3 service cards</li>
+        <li>24/7 emergency badge</li>
+        <li>Scroll fade-in effects</li>
+      </ul>
+      <span class="go">View Demo →</span>
+    </a>
+
+    <a class="card featured" href="./standard/index.html">
+      <div class="ribbon">Popular</div>
+      <div class="tier-name">Standard</div>
+      <div class="price">$1,249<small> / one-time</small></div>
+      <p class="tier-desc">More to sell with: animated gauge hero, 5 services, testimonials, a map, and a working contact form.</p>
+      <ul class="feat">
+        <li>Temperature-gauge hero</li>
+        <li>5 services + testimonials</li>
+        <li>Contact form &amp; map</li>
+        <li>Mobile hamburger nav</li>
+      </ul>
+      <span class="go">View Demo →</span>
+    </a>
+
+    <a class="card" href="./premium/index.html">
+      <div class="tier-name"><span class="ice">Premium</span></div>
+      <div class="price">$2,499<small> / one-time</small></div>
+      <p class="tier-desc">A cinematic, interactive flagship: drag-to-set thermostat, savings slider, financing calculator, and full SEO.</p>
+      <ul class="feat">
+        <li>Snowfall + heat-shimmer hero</li>
+        <li>Interactive thermostat dial</li>
+        <li>Financing calculator</li>
+        <li>LocalBusiness schema + SEO</li>
+      </ul>
+      <span class="go">View Demo →</span>
+    </a>
+  </div>
+
+  <footer>
+    ArcticEdge Heating &amp; Cooling — demo set. Deploy path <a href="#">/HVAC-Demos/</a> · GitHub Pages ready.
+  </footer>
+</body>
+</html>

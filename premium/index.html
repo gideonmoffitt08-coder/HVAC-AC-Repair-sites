@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>ArcticEdge Heating &amp; Cooling | Premium HVAC Repair, Installation &amp; Smart Comfort</title>
+  <meta name="description" content="ArcticEdge Heating & Cooling — premium HVAC repair, high-efficiency installation, smart thermostats, financing, and 24/7 emergency service. Get an instant quote and see your energy savings." />
+  <meta name="keywords" content="HVAC, AC repair, heating, air conditioning, furnace, heat pump, thermostat, HVAC financing, energy savings, ArcticEdge" />
+  <meta name="author" content="ArcticEdge Heating & Cooling" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://arcticedgehvac.example.com/premium/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ArcticEdge Heating & Cooling | Premium HVAC & Smart Comfort" />
+  <meta property="og:description" content="Premium HVAC repair, installation, financing, and 24/7 emergency service. See your savings and get an instant quote." />
+  <meta property="og:url" content="https://arcticedgehvac.example.com/premium/" />
+  <meta property="og:site_name" content="ArcticEdge Heating & Cooling" />
+  <meta property="og:image" content="https://arcticedgehvac.example.com/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ArcticEdge Heating & Cooling | Premium HVAC" />
+  <meta name="twitter:description" content="Premium HVAC repair, installation, financing & 24/7 emergency service." />
+
+  <!-- LocalBusiness structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "name": "ArcticEdge Heating & Cooling",
+    "image": "https://arcticedgehvac.example.com/og-image.jpg",
+    "@id": "https://arcticedgehvac.example.com/#business",
+    "url": "https://arcticedgehvac.example.com/premium/",
+    "telephone": "+1-555-888-1234",
+    "email": "service@arcticedgehvac.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1420 Frostline Ave",
+      "addressLocality": "Metro City",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 34.0522, "longitude": -118.2437 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00", "closes": "23:59"
+    }],
+    "areaServed": "Greater Metro Area",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "327" },
+    "sameAs": [
+      "https://www.facebook.com/arcticedgehvac",
+      "https://www.instagram.com/arcticedgehvac"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0A1628; --ice: #4FC3F7; --steel: #78909C;
+      --white: #F0F8FF; --orange: #FF6B35; --navy-2: #122036;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', sans-serif; background: var(--navy); color: var(--white); line-height: 1.6; overflow-x: hidden; }
+    h1, h2, h3, .brand, .btn { font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 3px; color: var(--orange); font-family: 'Oswald'; font-size: 0.82rem; }
+    .btn { display: inline-flex; align-items: center; gap: 9px; padding: 13px 26px; border-radius: 10px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; font-size: 0.92rem; cursor: pointer; transition: transform .2s, box-shadow .2s; border: none; }
+    .btn-primary { background: var(--ice); color: var(--navy); box-shadow: 0 10px 26px rgba(79,195,247,0.3); }
+    .btn-orange { background: var(--orange); color: #fff; box-shadow: 0 10px 26px rgba(255,107,53,0.3); }
+    .btn-ghost { background: transparent; border: 1.5px solid var(--steel); color: var(--white); }
+    .btn:hover { transform: translateY(-3px); }
+
+    /* Sticky nav transparent -> navy on scroll */
+    header { position: fixed; top: 0; left: 0; right: 0; z-index: 80; transition: background .35s ease, border-color .35s ease, backdrop-filter .35s; background: transparent; border-bottom: 1px solid transparent; }
+    header.scrolled { background: rgba(10,22,40,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(120,144,156,0.25); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 74px; }
+    .brand { font-size: 1.45rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .brand span { color: var(--ice); }
+    .logo-mark { width: 36px; height: 36px; border-radius: 9px; background: linear-gradient(135deg, var(--ice), #1b6fa8); display: grid; place-items: center; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { color: var(--white); font-size: 0.94rem; transition: color .2s; }
+    .nav-links a:hover { color: var(--ice); }
+    .call-btn { background: var(--orange); color: #fff; padding: 9px 18px; border-radius: 8px; font-family: 'Oswald'; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 6px; }
+    .hamburger span { width: 26px; height: 3px; background: var(--white); border-radius: 2px; transition: .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+    @media (max-width: 880px) {
+      .hamburger { display: flex; }
+      .nav-links { position: absolute; top: 74px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--navy-2); max-height: 0; overflow: hidden; transition: max-height .35s ease; border-bottom: 1px solid rgba(120,144,156,0.2); }
+      .nav-links.show { max-height: 420px; }
+      .nav-links a { width: 100%; padding: 15px 22px; border-top: 1px solid rgba(120,144,156,0.12); }
+      .call-btn { border-radius: 0; }
+    }
+
+    /* ===== CINEMATIC HERO ===== */
+    .hero { position: relative; min-height: 100vh; display: grid; place-items: center; overflow: hidden; background: linear-gradient(180deg, #050b14 0%, #0A1628 45%, #0e2138 100%); }
+    /* snowflakes */
+    .snow { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+    .flake { position: absolute; top: -10px; color: #cdeefb; opacity: 0; border-radius: 50%; background: radial-gradient(circle, #ffffff, #9fd9f5); animation: fall linear infinite; }
+    @keyframes fall {
+      0% { transform: translateY(-10px) translateX(0) rotate(0); opacity: 0; }
+      10% { opacity: 0.9; }
+      90% { opacity: 0.7; }
+      100% { transform: translateY(105vh) translateX(40px) rotate(360deg); opacity: 0; }
+    }
+    /* heat shimmer rising from bottom */
+    .heat-shimmer { position: absolute; bottom: 0; left: 0; right: 0; height: 38%; z-index: 1; pointer-events: none;
+      background: linear-gradient(0deg, rgba(255,107,53,0.20), rgba(255,107,53,0.06) 45%, transparent);
+      filter: blur(2px); mix-blend-mode: screen;
+      animation: shimmer 4s ease-in-out infinite; transform-origin: bottom; }
+    @keyframes shimmer { 0%,100% { transform: scaleY(1) skewX(0deg); opacity: 0.75; } 50% { transform: scaleY(1.08) skewX(1.5deg); opacity: 1; } }
+    .heat-haze { position: absolute; bottom: 0; left: 0; right: 0; height: 24%; z-index: 1; pointer-events: none;
+      background: repeating-linear-gradient(90deg, transparent, rgba(255,180,120,0.05) 20px, transparent 40px);
+      animation: haze 6s linear infinite; }
+    @keyframes haze { from { background-position: 0 0; } to { background-position: 200px 0; } }
+
+    .hero-content { position: relative; z-index: 3; text-align: center; max-width: 820px; padding: 110px 22px 60px; }
+    .hero-content .emergency { margin-bottom: 22px; }
+    .emergency { display: inline-flex; align-items: center; gap: 9px; background: rgba(255,107,53,0.12); border: 1px solid rgba(255,107,53,0.5); padding: 7px 15px; border-radius: 30px; font-size: 0.85rem; font-weight: 600; color: #ffd7c7; }
+    .pulse-dot { width: 11px; height: 11px; border-radius: 50%; background: #ff3b3b; position: relative; }
+    .pulse-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #ff3b3b; animation: pulseRing 1.6s ease-out infinite; }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3.2); opacity: 0; } }
+    .hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.02; font-weight: 700; margin: 10px 0 18px; }
+    .hero h1 .ice { color: var(--ice); }
+    .hero p.lead { color: #cfe0ec; font-size: clamp(1.05rem, 2.2vw, 1.3rem); max-width: 600px; margin: 0 auto 30px; }
+    .hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .scroll-cue { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); z-index: 3; color: var(--steel); animation: bob 2s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translate(-50%,0); } 50% { transform: translate(-50%,10px); } }
+
+    section.block { padding: 86px 0; position: relative; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 50px; }
+    .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: 8px 0 12px; }
+    .section-head p { color: var(--steel); }
+
+    /* ===== FLIP CARDS (7) ===== */
+    .services { background: linear-gradient(180deg, var(--navy), #0c1a2e); }
+    .flip-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .flip { perspective: 1100px; height: 230px; }
+    .flip-inner { position: relative; width: 100%; height: 100%; transition: transform .7s cubic-bezier(.4,.2,.2,1); transform-style: preserve-3d; }
+    .flip:hover .flip-inner, .flip:focus-within .flip-inner { transform: rotateY(180deg); }
+    .flip-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border: 1px solid rgba(120,144,156,0.22); }
+    .flip-front { background: var(--navy-2); }
+    .flip-back { background: linear-gradient(160deg, #14406b, #0f2a47); transform: rotateY(180deg); border-color: rgba(79,195,247,0.4); }
+    .flip-icon { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 14px; background: linear-gradient(135deg, rgba(79,195,247,0.2), rgba(79,195,247,0.05)); border: 1px solid rgba(79,195,247,0.3); }
+    .flip h3 { font-size: 1.2rem; }
+    .flip-back p { color: #d6ecf8; font-size: 0.95rem; }
+    .flip-hint { font-size: 0.72rem; color: var(--steel); margin-top: 8px; letter-spacing: 1px; text-transform: uppercase; }
+
+    /* ===== INTERACTIVE THERMOSTAT ===== */
+    .thermo-section { background: #0c1a2e; }
+    .thermo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+    @media (max-width: 860px) { .thermo-grid { grid-template-columns: 1fr; } }
+    .thermo-wrap { display: grid; place-items: center; }
+    .thermo { position: relative; width: 280px; height: 280px; touch-action: none; user-select: none; }
+    .thermo svg { width: 100%; height: 100%; }
+    .thermo-readout { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; }
+    .thermo-temp { font-family: 'Oswald'; font-size: 4rem; font-weight: 700; line-height: 1; transition: color .2s; }
+    .thermo-mode { font-family: 'Oswald'; letter-spacing: 3px; text-transform: uppercase; font-size: 0.85rem; color: var(--steel); margin-top: 6px; }
+    .thermo-handle { cursor: grab; }
+    .thermo-handle:active { cursor: grabbing; }
+    .thermo-help { color: var(--steel); font-size: 0.9rem; margin-top: 16px; text-align: center; }
+
+    /* ===== BEFORE/AFTER ENERGY BILL SLIDER ===== */
+    .savings { background: linear-gradient(180deg, #0c1a2e, var(--navy)); }
+    .slider-card { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.25); border-radius: 20px; padding: 30px; max-width: 760px; margin: 0 auto; }
+    .bill-compare { position: relative; height: 240px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(120,144,156,0.25); }
+    .bill-panel { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; }
+    .bill-before { background: linear-gradient(135deg, #4a1f17, #2a120d); }
+    .bill-after { background: linear-gradient(135deg, #103a2a, #0c2a40); clip-path: inset(0 0 0 50%); }
+    .bill-label { font-family: 'Oswald'; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; margin-bottom: 6px; }
+    .bill-before .bill-label { color: #ff8a6e; }
+    .bill-after .bill-label { color: #5fe0a0; }
+    .bill-amount { font-family: 'Oswald'; font-size: 3rem; font-weight: 700; }
+    .bill-sub { color: rgba(240,248,255,0.7); font-size: 0.85rem; margin-top: 4px; }
+    .bill-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--ice); z-index: 5; transform: translateX(-50%); }
+    .bill-knob { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 42px; height: 42px; border-radius: 50%; background: var(--ice); z-index: 6; display: grid; place-items: center; cursor: ew-resize; box-shadow: 0 4px 14px rgba(0,0,0,0.5); touch-action: none; }
+    .bill-knob svg { stroke: var(--navy); }
+    .savings-readout { text-align: center; margin-top: 22px; }
+    .savings-readout strong { color: #5fe0a0; font-family: 'Oswald'; font-size: 2rem; }
+    .savings-readout span { color: var(--steel); display: block; font-size: 0.9rem; }
+
+    /* ===== FINANCING CALCULATOR ===== */
+    .finance { background: var(--navy); }
+    .finance-card { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.25); border-radius: 20px; padding: 34px; max-width: 720px; margin: 0 auto; }
+    .budget-row { display: flex; align-items: center; gap: 16px; margin: 24px 0 8px; }
+    .budget-row input[type=range] { flex: 1; accent-color: var(--ice); height: 6px; }
+    .budget-value { font-family: 'Oswald'; font-size: 1.8rem; color: var(--ice); min-width: 120px; text-align: right; }
+    .qualify { margin-top: 26px; padding: 26px; border-radius: 16px; border: 1px solid rgba(79,195,247,0.4); background: linear-gradient(135deg, rgba(79,195,247,0.1), rgba(79,195,247,0.02)); text-align: center; transition: all .3s; }
+    .qualify .tier-name { font-family: 'Oswald'; font-size: 1.8rem; color: var(--ice); }
+    .qualify .tier-detail { color: #cfe0ec; margin-top: 8px; }
+    .qualify.none { border-color: rgba(255,107,53,0.4); background: linear-gradient(135deg, rgba(255,107,53,0.1), transparent); }
+    .qualify.none .tier-name { color: var(--orange); }
+    .tier-pills { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+    .pill { font-size: 0.78rem; padding: 5px 12px; border-radius: 20px; border: 1px solid rgba(120,144,156,0.4); color: var(--steel); transition: .25s; }
+    .pill.active { background: var(--ice); color: var(--navy); border-color: var(--ice); font-weight: 600; }
+
+    /* ===== TESTIMONIALS CAROUSEL ===== */
+    .testi { background: linear-gradient(180deg, var(--navy), #0c1a2e); }
+    .carousel { position: relative; max-width: 740px; margin: 0 auto; overflow: hidden; border-radius: 18px; }
+    .carousel-track { display: flex; transition: transform .55s cubic-bezier(.5,0,.2,1); }
+    .slide { min-width: 100%; padding: 40px; text-align: center; }
+    .slide .stars { color: #ffc24b; letter-spacing: 3px; font-size: 1.2rem; margin-bottom: 14px; }
+    .slide p { font-style: italic; color: #d6e4ee; font-size: 1.15rem; max-width: 560px; margin: 0 auto 18px; }
+    .slide .who { font-family: 'Oswald'; font-size: 1.1rem; }
+    .slide .where { color: var(--steel); font-size: 0.9rem; }
+    .carousel-btns { display: flex; justify-content: center; gap: 12px; margin-top: 22px; align-items: center; }
+    .carousel-btns button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(120,144,156,0.4); background: var(--navy-2); color: var(--white); cursor: pointer; font-size: 1.2rem; transition: .25s; }
+    .carousel-btns button:hover { border-color: var(--ice); color: var(--ice); }
+    .dots { display: flex; gap: 8px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(120,144,156,0.4); cursor: pointer; transition: .25s; }
+    .dot.active { background: var(--ice); width: 26px; border-radius: 6px; }
+
+    /* ===== QUOTE FORM ===== */
+    .quote { background: #0c1a2e; }
+    .quote-card { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.25); border-radius: 20px; padding: 36px; max-width: 760px; margin: 0 auto; }
+    .field { margin-bottom: 18px; }
+    .field label { display: block; font-size: 0.85rem; color: #aebfcb; margin-bottom: 6px; font-weight: 600; }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border-radius: 9px; border: 1px solid rgba(120,144,156,0.35); background: #0c1a2e; color: var(--white); font-family: inherit; font-size: 0.98rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--ice); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 560px) { .two-col { grid-template-columns: 1fr; } }
+    .checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 4px; }
+    @media (max-width: 560px) { .checklist { grid-template-columns: 1fr; } }
+    .check { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(120,144,156,0.3); cursor: pointer; transition: .2s; font-size: 0.95rem; }
+    .check:hover { border-color: var(--ice); }
+    .check input { width: 18px; height: 18px; accent-color: var(--ice); flex-shrink: 0; }
+    .check.checked { border-color: var(--ice); background: rgba(79,195,247,0.08); }
+    /* urgency toggle */
+    .urgency { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 18px; border-radius: 12px; border: 1px solid rgba(120,144,156,0.3); margin: 18px 0; transition: .3s; }
+    .urgency.on { border-color: var(--orange); background: rgba(255,107,53,0.08); }
+    .urgency .u-label { font-family: 'Oswald'; letter-spacing: .5px; }
+    .urgency .u-sub { color: var(--steel); font-size: 0.85rem; }
+    .switch { position: relative; width: 58px; height: 32px; flex-shrink: 0; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .track { position: absolute; inset: 0; background: #1b2c44; border-radius: 30px; transition: .3s; cursor: pointer; }
+    .track::before { content: ""; position: absolute; width: 24px; height: 24px; left: 4px; top: 4px; background: var(--white); border-radius: 50%; transition: .3s; }
+    .switch input:checked + .track { background: var(--orange); }
+    .switch input:checked + .track::before { transform: translateX(26px); }
+    .form-success { display: none; background: rgba(79,195,247,0.12); border: 1px solid var(--ice); color: #d6f1ff; padding: 14px; border-radius: 10px; margin-top: 14px; }
+    .form-success.show { display: block; }
+    .form-note { font-size: 0.82rem; color: var(--steel); margin-top: 12px; text-align: center; }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    footer.site { background: var(--navy); border-top: 1px solid rgba(120,144,156,0.2); padding: 44px 0; text-align: center; color: var(--steel); font-size: 0.9rem; }
+    footer.site .brand { justify-content: center; margin-bottom: 12px; font-size: 1.3rem; }
+    footer.site .f-links { display: flex; gap: 22px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    footer.site .f-links a:hover { color: var(--ice); }
+  </style>
+</head>
+<body id="top">
+  <header id="siteHeader">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="logo-mark" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0A1628" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></span>
+        Arctic<span>Edge</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" onclick="closeNav()">Services</a>
+        <a href="#thermostat" onclick="closeNav()">Smart Control</a>
+        <a href="#savings" onclick="closeNav()">Savings</a>
+        <a href="#finance" onclick="closeNav()">Financing</a>
+        <a href="#quote" onclick="closeNav()">Get a Quote</a>
+        <a class="call-btn" href="tel:+15558881234">Call (555) 888-1234</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" onclick="toggleNav()"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== CINEMATIC HERO ===== -->
+    <section class="hero">
+      <div class="snow" id="snow" aria-hidden="true"></div>
+      <div class="heat-shimmer" aria-hidden="true"></div>
+      <div class="heat-haze" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="emergency"><span class="pulse-dot"></span> 24/7 Emergency Service</div>
+        <h1>Total Comfort,<br><span class="ice">Engineered</span> for You</h1>
+        <p class="lead">Premium HVAC repair, high-efficiency installation, and smart-home climate control — delivered by certified technicians who treat your home like their own.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#quote">Get Instant Quote</a>
+          <a class="btn btn-ghost" href="#savings">See Your Savings</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES: 7 FLIP CARDS ===== -->
+    <section class="block services" id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Comprehensive HVAC</div>
+          <h2>Seven Ways We Keep You Comfortable</h2>
+          <p>Hover or tap any card to see what's included.</p>
+        </div>
+        <div class="flip-grid" id="flipGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== INTERACTIVE THERMOSTAT ===== -->
+    <section class="block thermo-section" id="thermostat">
+      <div class="wrap">
+        <div class="thermo-grid">
+          <div class="reveal">
+            <div class="eyebrow">Smart Comfort</div>
+            <h2>Set the Perfect Temperature</h2>
+            <p style="color:var(--steel); margin:14px 0 18px;">Every ArcticEdge install comes smart-thermostat ready. Drag the dial to feel how effortless precise climate control can be — from a chilly 60° to a cozy 85°.</p>
+            <p style="color:#cfe0ec;">Below 68° it cools blue; above, it warms orange — just like the real thing.</p>
+          </div>
+          <div class="thermo-wrap reveal">
+            <div class="thermo" id="thermo">
+              <svg viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="92" fill="#0c1a2e" stroke="#1b2c44" stroke-width="3"/>
+                <circle cx="100" cy="100" r="78" fill="none" stroke="#152740" stroke-width="14"/>
+                <!-- progress arc -->
+                <circle id="thermoArc" cx="100" cy="100" r="78" fill="none" stroke="#4FC3F7" stroke-width="14" stroke-linecap="round"
+                  transform="rotate(135 100 100)" stroke-dasharray="490" stroke-dashoffset="245"/>
+                <!-- handle -->
+                <g class="thermo-handle" id="thermoHandle">
+                  <circle cx="100" cy="22" r="11" fill="#F0F8FF"/>
+                  <circle cx="100" cy="22" r="5" fill="#0A1628"/>
+                </g>
+              </svg>
+              <div class="thermo-readout">
+                <div>
+                  <div class="thermo-temp" id="thermoTemp">72°</div>
+                  <div class="thermo-mode" id="thermoMode">Cooling</div>
+                </div>
+              </div>
+            </div>
+            <p class="thermo-help">Drag the dial · pure JavaScript, no libraries</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BEFORE/AFTER ENERGY BILL SLIDER ===== -->
+    <section class="block savings" id="savings">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Real Results</div>
+          <h2>See What a New System Saves</h2>
+          <p>Drag the slider to compare a tired old unit against a high-efficiency ArcticEdge install.</p>
+        </div>
+        <div class="slider-card reveal">
+          <div class="bill-compare" id="billCompare">
+            <div class="bill-panel bill-before">
+              <div class="bill-label">Old System · Summer Bill</div>
+              <div class="bill-amount">$318</div>
+              <div class="bill-sub">SEER 10 · running constantly</div>
+            </div>
+            <div class="bill-panel bill-after" id="billAfter">
+              <div class="bill-label">ArcticEdge · Summer Bill</div>
+              <div class="bill-amount">$176</div>
+              <div class="bill-sub">SEER 20 · smart-staged cooling</div>
+            </div>
+            <div class="bill-divider" id="billDivider"></div>
+            <div class="bill-knob" id="billKnob">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+            </div>
+          </div>
+          <div class="savings-readout">
+            <strong>Save ~$142/mo</strong>
+            <span>about $1,704 a year — many systems pay for themselves</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINANCING CALCULATOR ===== -->
+    <section class="block finance" id="finance">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Flexible Financing</div>
+          <h2>What Can You Qualify For?</h2>
+          <p>Tell us your comfortable monthly budget and we'll match you to a system tier.</p>
+        </div>
+        <div class="finance-card reveal">
+          <label style="font-size:0.85rem;color:#aebfcb;font-weight:600;">Your monthly budget</label>
+          <div class="budget-row">
+            <input type="range" id="budget" min="40" max="320" step="5" value="120" />
+            <div class="budget-value" id="budgetValue">$120/mo</div>
+          </div>
+          <div class="tier-pills">
+            <span class="pill" data-tier="essential">Essential</span>
+            <span class="pill" data-tier="comfort">Comfort</span>
+            <span class="pill" data-tier="premium">Premium Smart</span>
+          </div>
+          <div class="qualify" id="qualify">
+            <div class="tier-name" id="qTier">Comfort System</div>
+            <div class="tier-detail" id="qDetail">High-efficiency AC + smart thermostat, installed. ~$6,500 financed over 60 months.</div>
+          </div>
+          <p class="form-note">Estimates only · subject to credit approval. Get an exact quote below.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS CAROUSEL ===== -->
+    <section class="block testi">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">5-Star Comfort</div>
+          <h2>What Our Customers Say</h2>
+        </div>
+        <div class="carousel reveal">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="slide"><div class="stars">★★★★★</div><p>"ArcticEdge replaced our 18-year-old unit in a single day. The house has never been this evenly cool, and the app control is fantastic."</p><div class="who">Maria Reyes</div><div class="where">Northgate · Full System Install</div></div>
+            <div class="slide"><div class="stars">★★★★★</div><p>"Called at 11pm during a heatwave — a tech was at our door before midnight. Professional, honest, and fairly priced. Customers for life."</p><div class="who">David Tran</div><div class="where">Lakeside · Emergency Repair</div></div>
+            <div class="slide"><div class="stars">★★★★★</div><p>"The financing made a premium system actually affordable. My energy bill dropped by nearly half. Wish I'd done it years ago."</p><div class="who">Sandra Kim</div><div class="where">Westbrook · Premium Smart</div></div>
+            <div class="slide"><div class="stars">★★★★★</div><p>"Their maintenance plan keeps everything running perfectly. The techs explain what they're doing and never push unnecessary work."</p><div class="who">James Okafor</div><div class="where">Hillcrest · Maintenance Plan</div></div>
+          </div>
+        </div>
+        <div class="carousel-btns">
+          <button id="prevBtn" aria-label="Previous review">‹</button>
+          <div class="dots" id="dots"></div>
+          <button id="nextBtn" aria-label="Next review">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUOTE FORM ===== -->
+    <section class="block quote" id="quote">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Get Started</div>
+          <h2>Request Your Free Quote</h2>
+          <p>Pick what you need, flag emergencies, and we'll respond fast.</p>
+        </div>
+        <form class="quote-card reveal" id="quoteForm" onsubmit="return submitQuote(event)" novalidate>
+          <div class="two-col">
+            <div class="field"><label for="qName">Full Name</label><input id="qName" type="text" placeholder="Jordan Smith" required /></div>
+            <div class="field"><label for="qPhone">Phone</label><input id="qPhone" type="tel" placeholder="(555) 123-4567" required /></div>
+          </div>
+          <div class="two-col">
+            <div class="field"><label for="qEmail">Email</label><input id="qEmail" type="email" placeholder="you@email.com" required /></div>
+            <div class="field"><label for="qZip">ZIP Code</label><input id="qZip" type="text" placeholder="90210" required /></div>
+          </div>
+
+          <div class="field">
+            <label>What do you need? (select all that apply)</label>
+            <div class="checklist" id="checklist">
+              <label class="check"><input type="checkbox" value="AC Repair" /> AC Repair</label>
+              <label class="check"><input type="checkbox" value="Heating Repair" /> Heating Repair</label>
+              <label class="check"><input type="checkbox" value="New Installation" /> New Installation</label>
+              <label class="check"><input type="checkbox" value="Maintenance Plan" /> Maintenance Plan</label>
+              <label class="check"><input type="checkbox" value="Smart Thermostat" /> Smart Thermostat</label>
+              <label class="check"><input type="checkbox" value="Indoor Air Quality" /> Indoor Air Quality</label>
+            </div>
+          </div>
+
+          <div class="urgency" id="urgency">
+            <div>
+              <div class="u-label">Is this an emergency?</div>
+              <div class="u-sub">No heat or AC, gas smell, or water leak — we'll prioritize you.</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="urgentToggle" onchange="toggleUrgency()" />
+              <span class="track"></span>
+            </label>
+          </div>
+
+          <div class="field"><label for="qMsg">Anything else?</label><textarea id="qMsg" rows="3" placeholder="Tell us about your system or the issue…"></textarea></div>
+
+          <button class="btn btn-orange" type="submit" style="width:100%;justify-content:center;">Send My Quote Request</button>
+          <p class="form-note">Demo form — no data is stored or transmitted.</p>
+          <div class="form-success" id="quoteSuccess">✓ Thanks! In a live site, ArcticEdge would receive your request and call you back shortly.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="brand"><span class="logo-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0A1628" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></span>Arctic<span style="color:var(--ice)">Edge</span></div>
+      <div class="f-links">
+        <a href="#services">Services</a>
+        <a href="#finance">Financing</a>
+        <a href="#quote">Get a Quote</a>
+        <a href="tel:+15558881234">(555) 888-1234</a>
+        <a href="mailto:service@arcticedgehvac.com">service@arcticedgehvac.com</a>
+      </div>
+      <p>© 2026 ArcticEdge Heating &amp; Cooling · 1420 Frostline Ave, Metro City · Licensed &amp; Insured · 24/7 Emergency Service</p>
+    </div>
+  </footer>
+
+  <script>
+    /* ===== Nav ===== */
+    function toggleNav(){ document.getElementById('navLinks').classList.toggle('show'); document.getElementById('hamburger').classList.toggle('open'); }
+    function closeNav(){ document.getElementById('navLinks').classList.remove('show'); document.getElementById('hamburger').classList.remove('open'); }
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll); onScroll();
+
+    /* ===== Snowflakes ===== */
+    (function(){
+      const snow = document.getElementById('snow');
+      const N = 45;
+      for (let i = 0; i < N; i++){
+        const f = document.createElement('span');
+        f.className = 'flake';
+        const size = Math.random() * 6 + 3;
+        f.style.width = size + 'px';
+        f.style.height = size + 'px';
+        f.style.left = Math.random() * 100 + 'vw';
+        f.style.animationDuration = (Math.random() * 7 + 6) + 's';
+        f.style.animationDelay = (-Math.random() * 12) + 's';
+        f.style.opacity = (Math.random() * 0.5 + 0.4).toFixed(2);
+        snow.appendChild(f);
+      }
+    })();
+
+    /* ===== 7 Flip cards ===== */
+    (function(){
+      const services = [
+        { t:'AC Repair', d:'Fast, accurate diagnostics and same-day repairs to beat any heatwave.', ic:'<path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/>', c:'#4FC3F7' },
+        { t:'Heating Service', d:'Furnace and heat-pump repair, tune-ups, and safety inspections.', ic:'<path d="M12 2s4 4 4 8a4 4 0 0 1-8 0c0-4 4-8 4-8z"/><path d="M12 14v6"/>', c:'#FF6B35' },
+        { t:'System Installation', d:'Right-sized, high-efficiency systems installed clean and tested.', ic:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 22h10M12 18v4"/>', c:'#4FC3F7' },
+        { t:'Smart Thermostats', d:'App-controlled comfort, scheduling, and energy insights.', ic:'<circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/>', c:'#4FC3F7' },
+        { t:'Indoor Air Quality', d:'Filtration, UV purifiers, and humidity control for healthier air.', ic:'<path d="M2 12h4l3-8 4 16 3-8h4"/>', c:'#4FC3F7' },
+        { t:'Maintenance Plans', d:'Priority service and seasonal tune-ups that prevent breakdowns.', ic:'<path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M9 12l2 2 4-4"/>', c:'#4FC3F7' },
+        { t:'24/7 Emergency', d:'Round-the-clock response when comfort can\'t wait.', ic:'<path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 7v5l3 2"/>', c:'#FF6B35' }
+      ];
+      const grid = document.getElementById('flipGrid');
+      grid.innerHTML = services.map(s => `
+        <div class="flip" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <div class="flip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="${s.c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
+              <h3>${s.t}</h3>
+              <div class="flip-hint">Hover to learn more</div>
+            </div>
+            <div class="flip-face flip-back">
+              <h3>${s.t}</h3>
+              <p>${s.d}</p>
+            </div>
+          </div>
+        </div>`).join('');
+    })();
+
+    /* ===== Interactive thermostat (drag) ===== */
+    (function(){
+      const el = document.getElementById('thermo');
+      const handle = document.getElementById('thermoHandle');
+      const arc = document.getElementById('thermoArc');
+      const tempEl = document.getElementById('thermoTemp');
+      const modeEl = document.getElementById('thermoMode');
+      const MIN = 60, MAX = 85;
+      const START = -135, SWEEP = 270; // degrees, gap at bottom
+      const R = 78, CX = 100, CY = 100;
+      let temp = 72, dragging = false;
+
+      function tempToAngle(t){ return START + ((t - MIN) / (MAX - MIN)) * SWEEP; }
+      function render(){
+        const a = tempToAngle(temp);
+        // handle position around circle (0deg = top)
+        const hx = CX + R * Math.cos((a - 90) * Math.PI/180);
+        const hy = CY + R * Math.sin((a - 90) * Math.PI/180);
+        handle.setAttribute('transform', `translate(${hx-100} ${hy-22})`);
+        // arc fill
+        const frac = (temp - MIN) / (MAX - MIN);
+        const dash = 490;
+        arc.setAttribute('stroke-dasharray', (frac*dash) + ' ' + dash);
+        const color = temp <= 68 ? '#4FC3F7' : (temp >= 76 ? '#FF6B35' : '#9ad7c3');
+        arc.setAttribute('stroke', color);
+        tempEl.textContent = temp + '°';
+        tempEl.style.color = color;
+        modeEl.textContent = temp <= 70 ? 'Cooling' : (temp >= 74 ? 'Heating' : 'Auto');
+      }
+      function pointToTemp(clientX, clientY){
+        const rect = el.getBoundingClientRect();
+        const cx = rect.left + rect.width/2;
+        const cy = rect.top + rect.height/2;
+        let deg = Math.atan2(clientY - cy, clientX - cx) * 180 / Math.PI; // 0 = right
+        deg = deg + 90; // 0 = top
+        if (deg > 180) deg -= 360; // -180..180
+        // our usable range: START(-135) .. START+SWEEP(135)
+        let val = (deg - START) / SWEEP;
+        val = Math.max(0, Math.min(1, val));
+        temp = Math.round(MIN + val * (MAX - MIN));
+        render();
+      }
+      function start(e){ dragging = true; move(e); }
+      function move(e){ if(!dragging) return; const p = e.touches ? e.touches[0] : e; pointToTemp(p.clientX, p.clientY); e.preventDefault(); }
+      function end(){ dragging = false; }
+      el.addEventListener('mousedown', start);
+      window.addEventListener('mousemove', move);
+      window.addEventListener('mouseup', end);
+      el.addEventListener('touchstart', start, {passive:false});
+      window.addEventListener('touchmove', move, {passive:false});
+      window.addEventListener('touchend', end);
+      // click anywhere on dial also sets
+      el.addEventListener('click', (e)=>{ if(!dragging) pointToTemp(e.clientX, e.clientY); });
+      render();
+    })();
+
+    /* ===== Before/After bill slider ===== */
+    (function(){
+      const box = document.getElementById('billCompare');
+      const after = document.getElementById('billAfter');
+      const divider = document.getElementById('billDivider');
+      const knob = document.getElementById('billKnob');
+      let dragging = false;
+      function setPos(clientX){
+        const rect = box.getBoundingClientRect();
+        let pct = ((clientX - rect.left) / rect.width) * 100;
+        pct = Math.max(4, Math.min(96, pct));
+        after.style.clipPath = `inset(0 0 0 ${pct}%)`;
+        divider.style.left = pct + '%';
+        knob.style.left = pct + '%';
+      }
+      const start = ()=> dragging = true;
+      const end = ()=> dragging = false;
+      const move = (e)=>{ if(!dragging) return; const p = e.touches ? e.touches[0] : e; setPos(p.clientX); e.preventDefault(); };
+      knob.addEventListener('mousedown', start);
+      box.addEventListener('mousedown', (e)=>{ dragging = true; setPos(e.clientX); });
+      window.addEventListener('mousemove', move);
+      window.addEventListener('mouseup', end);
+      knob.addEventListener('touchstart', start, {passive:false});
+      box.addEventListener('touchstart', (e)=>{ dragging = true; const p=e.touches[0]; setPos(p.clientX); }, {passive:false});
+      window.addEventListener('touchmove', move, {passive:false});
+      window.addEventListener('touchend', end);
+    })();
+
+    /* ===== Financing calculator ===== */
+    (function(){
+      const budget = document.getElementById('budget');
+      const val = document.getElementById('budgetValue');
+      const qTier = document.getElementById('qTier');
+      const qDetail = document.getElementById('qDetail');
+      const qualify = document.getElementById('qualify');
+      const pills = document.querySelectorAll('.pill');
+      const tiers = [
+        { min: 0,   key:'none',      name:'Let\'s Find an Option', detail:'Below typical financing minimums — call us about seasonal promos and rebates that can lower your monthly cost.' },
+        { min: 70,  key:'essential', name:'Essential System',     detail:'Reliable, efficient AC or furnace replacement. ~$3,900 financed over 60 months.' },
+        { min: 110, key:'comfort',   name:'Comfort System',       detail:'High-efficiency AC + smart thermostat, installed. ~$6,500 financed over 60 months.' },
+        { min: 180, key:'premium',   name:'Premium Smart System', detail:'Top-tier variable-speed system, smart controls & air quality package. ~$11,000 financed over 60 months.' }
+      ];
+      function update(){
+        const b = +budget.value;
+        val.textContent = '$' + b + '/mo';
+        let pick = tiers[0];
+        tiers.forEach(t => { if (b >= t.min) pick = t; });
+        qTier.textContent = pick.name;
+        qDetail.textContent = pick.detail;
+        qualify.classList.toggle('none', pick.key === 'none');
+        pills.forEach(p => p.classList.toggle('active', p.dataset.tier === pick.key));
+      }
+      budget.addEventListener('input', update);
+      update();
+    })();
+
+    /* ===== Testimonials carousel ===== */
+    (function(){
+      const track = document.getElementById('carouselTrack');
+      const slides = track.children.length;
+      const dotsWrap = document.getElementById('dots');
+      let idx = 0, timer;
+      for (let i=0;i<slides;i++){ const d=document.createElement('span'); d.className='dot'+(i===0?' active':''); d.onclick=()=>go(i); dotsWrap.appendChild(d); }
+      const dots = dotsWrap.children;
+      function go(i){ idx=(i+slides)%slides; track.style.transform=`translateX(-${idx*100}%)`; [...dots].forEach((d,j)=>d.classList.toggle('active',j===idx)); reset(); }
+      function reset(){ clearInterval(timer); timer=setInterval(()=>go(idx+1),6000); }
+      document.getElementById('nextBtn').onclick=()=>go(idx+1);
+      document.getElementById('prevBtn').onclick=()=>go(idx-1);
+      reset();
+    })();
+
+    /* ===== Quote form: checklist, urgency, submit ===== */
+    document.querySelectorAll('#checklist .check').forEach(c => {
+      const cb = c.querySelector('input');
+      cb.addEventListener('change', () => c.classList.toggle('checked', cb.checked));
+    });
+    function toggleUrgency(){
+      const on = document.getElementById('urgentToggle').checked;
+      document.getElementById('urgency').classList.toggle('on', on);
+    }
+    function submitQuote(e){
+      e.preventDefault();
+      const f = e.target;
+      if (!f.checkValidity()) { f.reportValidity(); return false; }
+      document.getElementById('quoteSuccess').classList.add('show');
+      f.reset();
+      document.querySelectorAll('#checklist .check').forEach(c=>c.classList.remove('checked'));
+      document.getElementById('urgency').classList.remove('on');
+      return false;
+    }
+
+    /* ===== Reveal on scroll ===== */
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target);} });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>

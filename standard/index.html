@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArcticEdge Heating &amp; Cooling — Trusted HVAC Service &amp; Repair</title>
+  <meta name="description" content="ArcticEdge Heating & Cooling delivers AC repair, heating, installation, indoor air quality, and maintenance with fast, friendly service. Request a quote today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0A1628; --ice: #4FC3F7; --steel: #78909C;
+      --white: #F0F8FF; --orange: #FF6B35; --navy-2: #122036;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', sans-serif; background: var(--navy); color: var(--white); line-height: 1.6; }
+    h1, h2, h3, .brand, .btn { font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 3px; color: var(--orange); font-family: 'Oswald'; font-size: 0.82rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px; padding: 13px 24px; border-radius: 10px;
+      font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; font-size: 0.92rem; cursor: pointer;
+      transition: transform .2s, box-shadow .2s; border: none;
+    }
+    .btn-primary { background: var(--ice); color: var(--navy); box-shadow: 0 10px 26px rgba(79,195,247,0.3); }
+    .btn-orange { background: var(--orange); color: #fff; }
+    .btn-ghost { background: transparent; border: 1.5px solid var(--steel); color: var(--white); }
+    .btn:hover { transform: translateY(-3px); }
+
+    /* Header + hamburger */
+    header { position: sticky; top: 0; z-index: 60; background: rgba(10,22,40,0.93); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(120,144,156,0.2); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .brand { font-size: 1.4rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .brand span { color: var(--ice); }
+    .logo-mark { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--ice), #1b6fa8); display: grid; place-items: center; }
+    .nav-links { display: flex; gap: 26px; align-items: center; }
+    .nav-links a { color: var(--white); font-size: 0.95rem; transition: color .2s; }
+    .nav-links a:hover { color: var(--ice); }
+    .call-btn { background: var(--orange); color: #fff; padding: 9px 18px; border-radius: 8px; font-family: 'Oswald'; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 6px; }
+    .hamburger span { width: 26px; height: 3px; background: var(--white); border-radius: 2px; transition: .3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+    @media (max-width: 800px) {
+      .hamburger { display: flex; }
+      .nav-links {
+        position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; gap: 0;
+        background: var(--navy-2); border-bottom: 1px solid rgba(120,144,156,0.25);
+        max-height: 0; overflow: hidden; transition: max-height .35s ease;
+      }
+      .nav-links.show { max-height: 340px; }
+      .nav-links a { width: 100%; padding: 16px 22px; border-top: 1px solid rgba(120,144,156,0.12); }
+      .call-btn { border-radius: 0; }
+    }
+
+    .emergency { display: inline-flex; align-items: center; gap: 9px; background: rgba(255,107,53,0.12); border: 1px solid rgba(255,107,53,0.5); padding: 7px 15px; border-radius: 30px; font-size: 0.85rem; font-weight: 600; color: #ffd7c7; }
+    .pulse-dot { width: 11px; height: 11px; border-radius: 50%; background: #ff3b3b; position: relative; }
+    .pulse-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #ff3b3b; animation: pulseRing 1.6s ease-out infinite; }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3.2); opacity: 0; } }
+
+    /* HERO with temp gauge */
+    .hero { position: relative; overflow: hidden; background: radial-gradient(circle at 78% 35%, #143052 0%, var(--navy) 62%); padding: 70px 0 90px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.08; font-weight: 700; margin: 18px 0 16px; }
+    .hero h1 .ice { color: var(--ice); }
+    .hero p.lead { color: #c6d6e2; font-size: 1.12rem; max-width: 520px; margin-bottom: 26px; }
+    .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    @media (max-width: 820px) { .hero-grid { grid-template-columns: 1fr; } .hero-art { order: -1; } }
+    .hero-art { display: grid; place-items: center; }
+    .gauge-svg { width: 100%; max-width: 380px; filter: drop-shadow(0 18px 38px rgba(0,0,0,0.5)); }
+    /* Gauge needle animates from hot to cool on load */
+    .needle { transform-origin: 180px 180px; animation: sweep 3.2s cubic-bezier(.5,0,.3,1) forwards; }
+    @keyframes sweep {
+      0% { transform: rotate(70deg); }
+      55% { transform: rotate(70deg); }
+      100% { transform: rotate(-70deg); }
+    }
+    .gauge-fill { stroke-dasharray: 360; stroke-dashoffset: 360; animation: fillArc 3.2s cubic-bezier(.5,0,.3,1) forwards; }
+    @keyframes fillArc { 0%,55% { stroke-dashoffset: 360; } 100% { stroke-dashoffset: 150; } }
+    .gauge-temp { animation: tempColor 3.2s forwards; }
+    @keyframes tempColor { 0%,55% { fill: #ff5a3c; } 100% { fill: var(--ice); } }
+
+    /* Wave divider */
+    .wave-divider { line-height: 0; }
+    .wave-divider svg { width: 100%; height: 70px; display: block; }
+    .wave-path { animation: drift 8s ease-in-out infinite alternate; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+    /* scroll-triggered cold wave shimmer */
+    .cold-wave { opacity: 0; transition: opacity 1s ease; }
+    .cold-wave.lit { opacity: 1; }
+
+    section.block { padding: 78px 0; }
+    .section-head { text-align: center; max-width: 660px; margin: 0 auto 48px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 8px 0 12px; }
+    .section-head p { color: var(--steel); }
+
+    /* Services 5 cards */
+    .services { background: linear-gradient(180deg, var(--navy), #0c1a2e); }
+    .cards { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .svc-card { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.22); border-radius: 16px; padding: 28px 24px; transition: transform .3s, border-color .3s; }
+    .svc-card:hover { transform: translateY(-6px); border-color: var(--ice); }
+    .svc-icon { width: 54px; height: 54px; border-radius: 13px; display: grid; place-items: center; margin-bottom: 16px; background: linear-gradient(135deg, rgba(79,195,247,0.2), rgba(79,195,247,0.05)); border: 1px solid rgba(79,195,247,0.3); }
+    .svc-card h3 { font-size: 1.25rem; margin-bottom: 7px; }
+    .svc-card p { color: var(--steel); font-size: 0.95rem; }
+
+    /* Map + form */
+    .reach { background: #0c1a2e; }
+    .reach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: stretch; }
+    @media (max-width: 860px) { .reach-grid { grid-template-columns: 1fr; } }
+    .map-box { border-radius: 16px; overflow: hidden; border: 1px solid rgba(120,144,156,0.25); min-height: 360px; position: relative; background: linear-gradient(135deg, #0f2238, #15304d); display: grid; place-items: center; }
+    .map-box iframe { width: 100%; height: 100%; border: 0; position: absolute; inset: 0; }
+    .map-placeholder { text-align: center; color: var(--steel); padding: 30px; }
+    .map-placeholder svg { margin-bottom: 12px; }
+    form { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.22); border-radius: 16px; padding: 30px; }
+    form h3 { font-size: 1.5rem; margin-bottom: 6px; }
+    form p.sub { color: var(--steel); margin-bottom: 20px; font-size: 0.95rem; }
+    .field { margin-bottom: 16px; }
+    .field label { display: block; font-size: 0.85rem; color: #aebfcb; margin-bottom: 6px; font-weight: 600; letter-spacing: .3px; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 12px 14px; border-radius: 9px; border: 1px solid rgba(120,144,156,0.35);
+      background: #0c1a2e; color: var(--white); font-family: inherit; font-size: 0.98rem; transition: border-color .2s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--ice); }
+    .field textarea { resize: vertical; min-height: 96px; }
+    .form-note { font-size: 0.82rem; color: var(--steel); margin-top: 12px; text-align: center; }
+    .form-success { display: none; background: rgba(79,195,247,0.12); border: 1px solid var(--ice); color: #d6f1ff; padding: 14px; border-radius: 10px; margin-top: 14px; font-size: 0.95rem; }
+    .form-success.show { display: block; }
+
+    /* Testimonials */
+    .testi { background: linear-gradient(180deg, #0c1a2e, var(--navy)); }
+    .testi-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .review { background: var(--navy-2); border: 1px solid rgba(120,144,156,0.22); border-radius: 16px; padding: 28px; }
+    .stars { color: #ffc24b; letter-spacing: 2px; margin-bottom: 12px; font-size: 1.05rem; }
+    .review p { color: #cfdce6; font-style: italic; margin-bottom: 16px; }
+    .reviewer { display: flex; align-items: center; gap: 12px; }
+    .avatar { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--ice), #1b6fa8); display: grid; place-items: center; font-family: 'Oswald'; color: var(--navy); font-weight: 700; }
+    .reviewer strong { font-family: 'Oswald'; font-weight: 600; }
+    .reviewer small { display: block; color: var(--steel); }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    footer.site { background: var(--navy); border-top: 1px solid rgba(120,144,156,0.2); padding: 38px 0; text-align: center; color: var(--steel); font-size: 0.9rem; }
+    footer.site .brand { justify-content: center; margin-bottom: 10px; font-size: 1.2rem; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A1628" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></span>
+        Arctic<span>Edge</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" onclick="closeNav()">Services</a>
+        <a href="#reach" onclick="closeNav()">Service Area</a>
+        <a href="#quote" onclick="closeNav()">Get a Quote</a>
+        <a href="#reviews" onclick="closeNav()">Reviews</a>
+        <a class="call-btn" href="tel:+15558881234">Call (555) 888-1234</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" onclick="toggleNav()"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="emergency"><span class="pulse-dot"></span> 24/7 Emergency Service</div>
+          <h1>Perfect Comfort, <span class="ice">Every Season</span></h1>
+          <p class="lead">From sweltering summers to freezing nights, ArcticEdge keeps your home dialed in. Expert repair, installation, and maintenance — backed by a 100% satisfaction guarantee.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#quote">Request a Quote</a>
+            <a class="btn btn-ghost" href="tel:+15558881234">Call Now</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <!-- Temperature gauge: animates hot -> cool on load -->
+          <svg class="gauge-svg" viewBox="0 0 360 280" role="img" aria-label="Temperature gauge animating from hot to cool">
+            <defs>
+              <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#ff5a3c"/>
+                <stop offset="0.5" stop-color="#ffd24b"/>
+                <stop offset="1" stop-color="#4FC3F7"/>
+              </linearGradient>
+            </defs>
+            <!-- track -->
+            <path d="M70 200 A120 120 0 0 1 290 200" fill="none" stroke="#1b2c44" stroke-width="22" stroke-linecap="round"/>
+            <!-- animated fill -->
+            <path class="gauge-fill" d="M70 200 A120 120 0 0 1 290 200" fill="none" stroke="url(#arcGrad)" stroke-width="22" stroke-linecap="round"/>
+            <!-- ticks -->
+            <g stroke="#3a5170" stroke-width="2">
+              <line x1="60" y1="200" x2="48" y2="200"/>
+              <line x1="180" y1="74" x2="180" y2="60"/>
+              <line x1="300" y1="200" x2="312" y2="200"/>
+            </g>
+            <text x="48" y="222" font-family="Oswald" font-size="13" fill="#ff5a3c" text-anchor="middle">HOT</text>
+            <text x="312" y="222" font-family="Oswald" font-size="13" fill="#4FC3F7" text-anchor="middle">COOL</text>
+            <!-- needle -->
+            <g class="needle">
+              <line x1="180" y1="180" x2="180" y2="92" stroke="#F0F8FF" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="180" cy="180" r="12" fill="#F0F8FF"/>
+              <circle cx="180" cy="180" r="5" fill="#0A1628"/>
+            </g>
+            <text class="gauge-temp" x="180" y="252" font-family="Oswald" font-size="34" font-weight="700" fill="#4FC3F7" text-anchor="middle">68°F</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- wave divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none">
+        <path class="wave-path" fill="#0c1a2e" d="M0,40 C150,10 350,70 600,40 C850,10 1050,70 1200,40 L1200,70 L0,70 Z"/>
+        <path class="wave-path cold-wave" fill="#4FC3F7" fill-opacity="0.18" d="M0,46 C200,18 400,72 600,46 C800,20 1000,72 1200,46 L1200,70 L0,70 Z"/>
+      </svg>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="block services" id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Full-Service HVAC</div>
+          <h2>Everything Your System Needs</h2>
+          <p>One trusted team for repair, replacement, and year-round care.</p>
+        </div>
+        <div class="cards">
+          <div class="svc-card reveal">
+            <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></div>
+            <h3>AC Repair</h3>
+            <p>Fast diagnosis and same-day fixes to beat the heat.</p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 4 4 8a4 4 0 0 1-8 0c0-4 4-8 4-8z"/><path d="M12 14v6"/></svg></div>
+            <h3>Heating</h3>
+            <p>Furnace &amp; heat-pump repair to keep winter outside.</p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 22h10M12 18v4"/></svg></div>
+            <h3>Installation</h3>
+            <p>Right-sized, high-efficiency systems installed clean.</p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Maintenance</h3>
+            <p>Seasonal tune-ups that prevent costly breakdowns.</p>
+          </div>
+          <div class="svc-card reveal">
+            <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-8 4 16 3-8h4"/></svg></div>
+            <h3>Indoor Air Quality</h3>
+            <p>Filtration, humidity &amp; purifiers for healthier air.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP + FORM -->
+    <section class="block reach" id="reach">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Reach Out</div>
+          <h2>Find Us &amp; Get a Quote</h2>
+          <p>Serving the greater metro area — request service in under a minute.</p>
+        </div>
+        <div class="reach-grid" id="quote">
+          <div class="map-box reveal">
+            <!-- Google Maps embed placeholder -->
+            <div class="map-placeholder">
+              <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#4FC3F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <h3 style="font-family:'Oswald';color:var(--white);margin-bottom:6px;">Google Maps Embed</h3>
+              <p>Replace this block with your Google Maps <code>&lt;iframe&gt;</code> embed for the ArcticEdge service area.</p>
+            </div>
+            <!-- Example: <iframe src="https://www.google.com/maps/embed?pb=..." loading="lazy"></iframe> -->
+          </div>
+
+          <form id="contactForm" onsubmit="return submitForm(event)" novalidate>
+            <h3>Request Service</h3>
+            <p class="sub">Tell us what's going on and we'll call you back fast.</p>
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" placeholder="Jordan Smith" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" required />
+            </div>
+            <div class="field">
+              <label for="issue">Issue Type</label>
+              <select id="issue" name="issue" required>
+                <option value="" disabled selected>Select an issue…</option>
+                <option>AC not cooling</option>
+                <option>Heating not working</option>
+                <option>Strange noise / smell</option>
+                <option>New system / installation</option>
+                <option>Routine maintenance</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Describe what you're experiencing…"></textarea>
+            </div>
+            <button class="btn btn-orange" type="submit" style="width:100%;justify-content:center;">Send Request</button>
+            <p class="form-note">This is a demo form — submissions are not stored.</p>
+            <div class="form-success" id="formSuccess">✓ Thanks! In a live site this would send your request to ArcticEdge.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="block testi" id="reviews">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Happy Customers</div>
+          <h2>Trusted Across the Metro</h2>
+          <p>Real comfort, real results — here's what neighbors say.</p>
+        </div>
+        <div class="testi-grid">
+          <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Our AC died during a heatwave and ArcticEdge had a tech out within two hours. Cool again by dinner. Lifesavers."</p>
+            <div class="reviewer"><div class="avatar">MR</div><div><strong>Maria R.</strong><small>Northgate</small></div></div>
+          </div>
+          <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"They installed a new high-efficiency furnace and my heating bill dropped noticeably. Clean, on time, no upsell pressure."</p>
+            <div class="reviewer"><div class="avatar">DT</div><div><strong>David T.</strong><small>Lakeside</small></div></div>
+          </div>
+          <div class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"I'm on their maintenance plan and it's the best money I spend each year. Honest techs who actually explain things."</p>
+            <div class="reviewer"><div class="avatar">SK</div><div><strong>Sandra K.</strong><small>Westbrook</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="brand"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A1628" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></span>Arctic<span style="color:var(--ice)">Edge</span></div>
+      <p>© 2026 ArcticEdge Heating &amp; Cooling · Licensed &amp; Insured · 24/7 Emergency Service · (555) 888-1234</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('show');
+      document.getElementById('hamburger').classList.toggle('open');
+    }
+    function closeNav() {
+      document.getElementById('navLinks').classList.remove('show');
+      document.getElementById('hamburger').classList.remove('open');
+    }
+    function submitForm(e) {
+      e.preventDefault();
+      const f = e.target;
+      if (!f.checkValidity()) { f.reportValidity(); return false; }
+      document.getElementById('formSuccess').classList.add('show');
+      f.reset();
+      return false;
+    }
+    // Reveal + scroll-triggered cold wave
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+    const coldWaves = document.querySelectorAll('.cold-wave');
+    const waveIO = new IntersectionObserver((entries) => {
+      entries.forEach((e) => e.target.classList.toggle('lit', e.isIntersecting));
+    }, { threshold: 0.4 });
+    coldWaves.forEach((w) => waveIO.observe(w));
+  </script>
+</body>
+</html>
